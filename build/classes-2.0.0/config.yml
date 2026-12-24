@@ -1,0 +1,60 @@
+settings:
+  reject-custom-as-vanilla: true
+shops:
+  vanilla_acquire:
+    type: ACQUIRE
+    title: <gradient:#FFD166:#F77F00><bold>原版收购</bold></gradient>
+    icon: minecraft:diamond
+    limits:
+      daily-money: 4000
+      daily-items: 0
+      daily-item-default: 0
+    folder: vanilla_acquire
+  stardew_acquire:
+    type: ACQUIRE
+    title: <gradient:#86EFAC:#15803D><bold>星露谷收购</bold></gradient>
+    icon: ce:customcrops:stardew_broccoli
+    limits:
+      daily-money: 4000
+      daily-items: 0
+      daily-item-default: 0
+    folder: stardew_acquire
+  vanilla_sale:
+    type: SALE
+    title: <gradient:#93C5FD:#1D4ED8><bold>原版出售</bold></gradient>
+    icon: minecraft:copper_ingot
+    folder: vanilla_sale
+  building_sale:
+    type: SALE
+    title: <gradient:#E0E7FF:#6366F1><bold>建 材 商 店</bold></gradient>
+    icon: minecraft:bricks
+    folder: building_sale
+  stardew_seed_shop:
+    type: SALE
+    title: <gradient:#7CFC9A:#2E8B57><bold>种子商店</bold></gradient>
+    icon: ce:customcrops:stardew_parsnip_seeds
+    folder: stardew_seed_shop
+  stardew_tool_shop:
+    type: SALE
+    title: <gradient:#FFD166:#F77F00><bold>工具商店</bold></gradient>
+    icon: ce:customcrops:dry_pot
+    folder: stardew_tool_shop
+  stardew_fert_shop:
+    type: SALE
+    title: <gradient:#A78BFA:#6D28D9><bold>肥料商店</bold></gradient>
+    icon: ce:customcrops:quality_1
+    folder: stardew_fert_shop
+  stardew_fishing_shop:
+    type: SALE
+    title: <gradient:#7DD3FC:#0369A1><bold>渔具商店</bold></gradient>
+    icon: cf:beginner_rod
+    folder: stardew_fishing_shop
+open-commands:
+  vanillaacquire: vanilla_acquire
+  stardewacquire: stardew_acquire
+  vanillasale: vanilla_sale
+  buildshop: building_sale
+  stardewseeds: stardew_seed_shop
+  stardewtools: stardew_tool_shop
+  stardewfert: stardew_fert_shop
+  fishinggear: stardew_fishing_shop

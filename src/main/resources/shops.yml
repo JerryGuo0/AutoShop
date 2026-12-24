@@ -1,0 +1,1043 @@
+# ==========================================================
+# AutoShop 商店配置
+#
+# type: ACQUIRE = 系统收购玩家物品（玩家放入物品，按 price 收购）
+# type: SALE    = 系统出售物品（玩家支付 price 购买）
+#
+# item 支持三种写法：
+#   minecraft:diamond                  原版物品
+#   ce:customcrops:stardew_broccoli   CraftEngine 自定义物品
+#   slimefun:某ID                     Slimefun 物品
+#
+# 收购商店 limits:
+#   daily-money:        每个玩家每天在该商店最多获得的金币；0 = 不限制
+#   daily-items:        每个玩家每天在该商店最多出售的物品总数；0 = 不限制
+#   daily-item-default: 每个玩家每天每种物品的默认上限；0 = 不限制
+# 单个物品的 daily-limit 覆盖 daily-item-default；-1 = 使用默认值，0 = 不限制
+#
+# 本文件附带的初始数据来自旧收购商店配置，仅作为起始值，请按需调整。
+# ==========================================================
+shops:
+  vanilla_acquire:
+    type: ACQUIRE
+    title: '<gradient:#FFD166:#F77F00><bold>原版收购</bold></gradient>'
+    icon: 'minecraft:diamond'
+    limits:
+      daily-money: 4000
+      daily-items: 0
+      daily-item-default: 0
+    items:
+      ancient_debris:
+        item: 'minecraft:ancient_debris'
+        price: 3.0
+        daily-limit: 0
+      diamond:
+        item: 'minecraft:diamond'
+        price: 2.0
+        daily-limit: 0
+      amethyst_shard:
+        item: 'minecraft:amethyst_shard'
+        price: 1.8
+        daily-limit: 0
+      gold_ingot:
+        item: 'minecraft:gold_ingot'
+        price: 1.4
+        daily-limit: 0
+      iron_ingot:
+        item: 'minecraft:iron_ingot'
+        price: 1.0
+        daily-limit: 0
+      quartz:
+        item: 'minecraft:quartz'
+        price: 1.0
+        daily-limit: 0
+      copper_ingot:
+        item: 'minecraft:copper_ingot'
+        price: 0.8
+        daily-limit: 0
+      lapis_lazuli:
+        item: 'minecraft:lapis_lazuli'
+        price: 0.6
+        daily-limit: 0
+      coal:
+        item: 'minecraft:coal'
+        price: 0.5
+        daily-limit: 0
+      redstone:
+        item: 'minecraft:redstone'
+        price: 0.5
+        daily-limit: 0
+      bamboo:
+        item: 'minecraft:bamboo'
+        price: 0.1
+        daily-limit: 0
+      beetroot:
+        item: 'minecraft:beetroot'
+        price: 0.1
+        daily-limit: 0
+      brown_mushroom:
+        item: 'minecraft:brown_mushroom'
+        price: 0.1
+        daily-limit: 0
+      cactus:
+        item: 'minecraft:cactus'
+        price: 0.1
+        daily-limit: 0
+      carrot:
+        item: 'minecraft:carrot'
+        price: 0.1
+        daily-limit: 0
+      cocoa_beans:
+        item: 'minecraft:cocoa_beans'
+        price: 0.1
+        daily-limit: 0
+      kelp:
+        item: 'minecraft:kelp'
+        price: 0.1
+        daily-limit: 0
+      melon_slice:
+        item: 'minecraft:melon_slice'
+        price: 0.1
+        daily-limit: 0
+      nether_wart:
+        item: 'minecraft:nether_wart'
+        price: 0.1
+        daily-limit: 0
+      potato:
+        item: 'minecraft:potato'
+        price: 0.1
+        daily-limit: 0
+      pumpkin:
+        item: 'minecraft:pumpkin'
+        price: 0.1
+        daily-limit: 0
+      red_mushroom:
+        item: 'minecraft:red_mushroom'
+        price: 0.1
+        daily-limit: 0
+      sugar_cane:
+        item: 'minecraft:sugar_cane'
+        price: 0.1
+        daily-limit: 0
+      sweet_berries:
+        item: 'minecraft:sweet_berries'
+        price: 0.1
+        daily-limit: 0
+      wheat:
+        item: 'minecraft:wheat'
+        price: 0.1
+        daily-limit: 0
+
+  stardew_acquire:
+    type: ACQUIRE
+    title: '<gradient:#86EFAC:#15803D><bold>星露谷收购</bold></gradient>'
+    icon: 'ce:customcrops:stardew_broccoli'
+    limits:
+      daily-money: 4000
+      daily-items: 0
+      daily-item-default: 0
+    items:
+      stardew_sweet_gem_berry_iridium:
+        item: 'ce:customcrops:stardew_sweet_gem_berry_iridium'
+        price: 90.0
+        daily-limit: 0
+      stardew_sweet_gem_berry_gold:
+        item: 'ce:customcrops:stardew_sweet_gem_berry_gold'
+        price: 60.0
+        daily-limit: 0
+      stardew_sweet_gem_berry_silver:
+        item: 'ce:customcrops:stardew_sweet_gem_berry_silver'
+        price: 45.0
+        daily-limit: 0
+      stardew_sweet_gem_berry:
+        item: 'ce:customcrops:stardew_sweet_gem_berry'
+        price: 30.0
+        daily-limit: 0
+      stardew_starfruit_iridium:
+        item: 'ce:customcrops:stardew_starfruit_iridium'
+        price: 27.0
+        daily-limit: 0
+      stardew_starfruit_gold:
+        item: 'ce:customcrops:stardew_starfruit_gold'
+        price: 18.0
+        daily-limit: 0
+      stardew_ancient_fruit_iridium:
+        item: 'ce:customcrops:stardew_ancient_fruit_iridium'
+        price: 16.5
+        daily-limit: 0
+      stardew_starfruit_silver:
+        item: 'ce:customcrops:stardew_starfruit_silver'
+        price: 13.5
+        daily-limit: 0
+      stardew_pumpkin_iridium:
+        item: 'ce:customcrops:stardew_pumpkin_iridium'
+        price: 11.52
+        daily-limit: 0
+      stardew_ancient_fruit_gold:
+        item: 'ce:customcrops:stardew_ancient_fruit_gold'
+        price: 11.0
+        daily-limit: 0
+      stardew_fairy_rose_iridium:
+        item: 'ce:customcrops:stardew_fairy_rose_iridium'
+        price: 10.44
+        daily-limit: 0
+      stardew_melon_iridium:
+        item: 'ce:customcrops:stardew_melon_iridium'
+        price: 9.0
+        daily-limit: 0
+      stardew_starfruit:
+        item: 'ce:customcrops:stardew_starfruit'
+        price: 9.0
+        daily-limit: 0
+      stardew_ancient_fruit_silver:
+        item: 'ce:customcrops:stardew_ancient_fruit_silver'
+        price: 8.25
+        daily-limit: 0
+      gigantic_pineapple:
+        item: 'ce:customcrops:gigantic_pineapple'
+        price: 7.92
+        daily-limit: 0
+      stardew_rhubarb_iridium:
+        item: 'ce:customcrops:stardew_rhubarb_iridium'
+        price: 7.92
+        daily-limit: 0
+      stardew_pumpkin_gold:
+        item: 'ce:customcrops:stardew_pumpkin_gold'
+        price: 7.68
+        daily-limit: 0
+      stardew_fairy_rose_gold:
+        item: 'ce:customcrops:stardew_fairy_rose_gold'
+        price: 6.96
+        daily-limit: 0
+      stardew_cauliflower_iridium:
+        item: 'ce:customcrops:stardew_cauliflower_iridium'
+        price: 6.3
+        daily-limit: 0
+      pitaya_golden_star:
+        item: 'ce:customcrops:pitaya_golden_star'
+        price: 6.16
+        daily-limit: 0
+      stardew_melon_gold:
+        item: 'ce:customcrops:stardew_melon_gold'
+        price: 6.0
+        daily-limit: 0
+      stardew_artichoke_iridium:
+        item: 'ce:customcrops:stardew_artichoke_iridium'
+        price: 5.76
+        daily-limit: 0
+      stardew_pumpkin_silver:
+        item: 'ce:customcrops:stardew_pumpkin_silver'
+        price: 5.76
+        daily-limit: 0
+      stardew_yam_iridium:
+        item: 'ce:customcrops:stardew_yam_iridium'
+        price: 5.76
+        daily-limit: 0
+      stardew_ancient_fruit:
+        item: 'ce:customcrops:stardew_ancient_fruit'
+        price: 5.5
+        daily-limit: 0
+      stardew_amaranth_iridium:
+        item: 'ce:customcrops:stardew_amaranth_iridium'
+        price: 5.4
+        daily-limit: 0
+      pineapple_golden_star:
+        item: 'ce:customcrops:pineapple_golden_star'
+        price: 5.28
+        daily-limit: 0
+      stardew_rhubarb_gold:
+        item: 'ce:customcrops:stardew_rhubarb_gold'
+        price: 5.28
+        daily-limit: 0
+      stardew_fairy_rose_silver:
+        item: 'ce:customcrops:stardew_fairy_rose_silver'
+        price: 5.22
+        daily-limit: 0
+      stardew_poppy_iridium:
+        item: 'ce:customcrops:stardew_poppy_iridium'
+        price: 5.04
+        daily-limit: 0
+      gigantic_cabbage:
+        item: 'ce:customcrops:gigantic_cabbage'
+        price: 4.62
+        daily-limit: 0
+      pitaya_silver_star:
+        item: 'ce:customcrops:pitaya_silver_star'
+        price: 4.62
+        daily-limit: 0
+      stardew_melon_silver:
+        item: 'ce:customcrops:stardew_melon_silver'
+        price: 4.5
+        daily-limit: 0
+      stardew_strawberry_iridium:
+        item: 'ce:customcrops:stardew_strawberry_iridium'
+        price: 4.32
+        daily-limit: 0
+      stardew_cauliflower_gold:
+        item: 'ce:customcrops:stardew_cauliflower_gold'
+        price: 4.2
+        daily-limit: 0
+      pineapple_silver_star:
+        item: 'ce:customcrops:pineapple_silver_star'
+        price: 3.96
+        daily-limit: 0
+      stardew_rhubarb_silver:
+        item: 'ce:customcrops:stardew_rhubarb_silver'
+        price: 3.96
+        daily-limit: 0
+      stardew_artichoke_gold:
+        item: 'ce:customcrops:stardew_artichoke_gold'
+        price: 3.84
+        daily-limit: 0
+      stardew_pumpkin:
+        item: 'ce:customcrops:stardew_pumpkin'
+        price: 3.84
+        daily-limit: 0
+      stardew_yam_gold:
+        item: 'ce:customcrops:stardew_yam_gold'
+        price: 3.84
+        daily-limit: 0
+      stardew_amaranth_gold:
+        item: 'ce:customcrops:stardew_amaranth_gold'
+        price: 3.6
+        daily-limit: 0
+      stardew_beet_iridium:
+        item: 'ce:customcrops:stardew_beet_iridium'
+        price: 3.6
+        daily-limit: 0
+      stardew_fairy_rose:
+        item: 'ce:customcrops:stardew_fairy_rose'
+        price: 3.48
+        daily-limit: 0
+      stardew_poppy_gold:
+        item: 'ce:customcrops:stardew_poppy_gold'
+        price: 3.36
+        daily-limit: 0
+      grape_golden_star:
+        item: 'ce:customcrops:grape_golden_star'
+        price: 3.3
+        daily-limit: 0
+      stardew_radish_iridium:
+        item: 'ce:customcrops:stardew_radish_iridium'
+        price: 3.24
+        daily-limit: 0
+      stardew_summer_spangle_iridium:
+        item: 'ce:customcrops:stardew_summer_spangle_iridium'
+        price: 3.24
+        daily-limit: 0
+      stardew_cauliflower_silver:
+        item: 'ce:customcrops:stardew_cauliflower_silver'
+        price: 3.15
+        daily-limit: 0
+      cabbage_golden_star:
+        item: 'ce:customcrops:cabbage_golden_star'
+        price: 3.08
+        daily-limit: 0
+      pitaya:
+        item: 'ce:customcrops:pitaya'
+        price: 3.08
+        daily-limit: 0
+      stardew_melon:
+        item: 'ce:customcrops:stardew_melon'
+        price: 3.0
+        daily-limit: 0
+      stardew_taro_root_iridium:
+        item: 'ce:customcrops:stardew_taro_root_iridium'
+        price: 3.0
+        daily-limit: 0
+      stardew_artichoke_silver:
+        item: 'ce:customcrops:stardew_artichoke_silver'
+        price: 2.88
+        daily-limit: 0
+      stardew_potato_iridium:
+        item: 'ce:customcrops:stardew_potato_iridium'
+        price: 2.88
+        daily-limit: 0
+      stardew_strawberry_gold:
+        item: 'ce:customcrops:stardew_strawberry_gold'
+        price: 2.88
+        daily-limit: 0
+      stardew_sunflower_iridium:
+        item: 'ce:customcrops:stardew_sunflower_iridium'
+        price: 2.88
+        daily-limit: 0
+      stardew_yam_silver:
+        item: 'ce:customcrops:stardew_yam_silver'
+        price: 2.88
+        daily-limit: 0
+      stardew_amaranth_silver:
+        item: 'ce:customcrops:stardew_amaranth_silver'
+        price: 2.7
+        daily-limit: 0
+      stardew_cranberries_iridium:
+        item: 'ce:customcrops:stardew_cranberries_iridium'
+        price: 2.7
+        daily-limit: 0
+      chinese_cabbage_golden_star:
+        item: 'ce:customcrops:chinese_cabbage_golden_star'
+        price: 2.64
+        daily-limit: 0
+      eggplant_golden_star:
+        item: 'ce:customcrops:eggplant_golden_star'
+        price: 2.64
+        daily-limit: 0
+      gigantic_tomato:
+        item: 'ce:customcrops:gigantic_tomato'
+        price: 2.64
+        daily-limit: 0
+      pepper_golden_star:
+        item: 'ce:customcrops:pepper_golden_star'
+        price: 2.64
+        daily-limit: 0
+      pineapple:
+        item: 'ce:customcrops:pineapple'
+        price: 2.64
+        daily-limit: 0
+      stardew_rhubarb:
+        item: 'ce:customcrops:stardew_rhubarb'
+        price: 2.64
+        daily-limit: 0
+      stardew_broccoli_iridium:
+        item: 'ce:customcrops:stardew_broccoli_iridium'
+        price: 2.52
+        daily-limit: 0
+      stardew_poppy_silver:
+        item: 'ce:customcrops:stardew_poppy_silver'
+        price: 2.52
+        daily-limit: 0
+      grape_silver_star:
+        item: 'ce:customcrops:grape_silver_star'
+        price: 2.47
+        daily-limit: 0
+      stardew_beet_gold:
+        item: 'ce:customcrops:stardew_beet_gold'
+        price: 2.4
+        daily-limit: 0
+      cabbage_silver_star:
+        item: 'ce:customcrops:cabbage_silver_star'
+        price: 2.31
+        daily-limit: 0
+      stardew_cactus_fruit_iridium:
+        item: 'ce:customcrops:stardew_cactus_fruit_iridium'
+        price: 2.25
+        daily-limit: 0
+      corn_golden_star:
+        item: 'ce:customcrops:corn_golden_star'
+        price: 2.2
+        daily-limit: 0
+      hop_golden_star:
+        item: 'ce:customcrops:hop_golden_star'
+        price: 2.2
+        daily-limit: 0
+      stardew_powdermelon_iridium:
+        item: 'ce:customcrops:stardew_powdermelon_iridium'
+        price: 2.16
+        daily-limit: 0
+      stardew_radish_gold:
+        item: 'ce:customcrops:stardew_radish_gold'
+        price: 2.16
+        daily-limit: 0
+      stardew_strawberry_silver:
+        item: 'ce:customcrops:stardew_strawberry_silver'
+        price: 2.16
+        daily-limit: 0
+      stardew_summer_spangle_gold:
+        item: 'ce:customcrops:stardew_summer_spangle_gold'
+        price: 2.16
+        daily-limit: 0
+      stardew_cauliflower:
+        item: 'ce:customcrops:stardew_cauliflower'
+        price: 2.1
+        daily-limit: 0
+      stardew_taro_root_gold:
+        item: 'ce:customcrops:stardew_taro_root_gold'
+        price: 2.0
+        daily-limit: 0
+      chinese_cabbage_silver_star:
+        item: 'ce:customcrops:chinese_cabbage_silver_star'
+        price: 1.98
+        daily-limit: 0
+      eggplant_silver_star:
+        item: 'ce:customcrops:eggplant_silver_star'
+        price: 1.98
+        daily-limit: 0
+      pepper_silver_star:
+        item: 'ce:customcrops:pepper_silver_star'
+        price: 1.98
+        daily-limit: 0
+      stardew_artichoke:
+        item: 'ce:customcrops:stardew_artichoke'
+        price: 1.92
+        daily-limit: 0
+      stardew_potato_gold:
+        item: 'ce:customcrops:stardew_potato_gold'
+        price: 1.92
+        daily-limit: 0
+      stardew_sunflower_gold:
+        item: 'ce:customcrops:stardew_sunflower_gold'
+        price: 1.92
+        daily-limit: 0
+      stardew_yam:
+        item: 'ce:customcrops:stardew_yam'
+        price: 1.92
+        daily-limit: 0
+      stardew_amaranth:
+        item: 'ce:customcrops:stardew_amaranth'
+        price: 1.8
+        daily-limit: 0
+      stardew_beet_silver:
+        item: 'ce:customcrops:stardew_beet_silver'
+        price: 1.8
+        daily-limit: 0
+      stardew_blue_jazz_iridium:
+        item: 'ce:customcrops:stardew_blue_jazz_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_blueberry_iridium:
+        item: 'ce:customcrops:stardew_blueberry_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_carrot_iridium:
+        item: 'ce:customcrops:stardew_carrot_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_coffee_bean_iridium:
+        item: 'ce:customcrops:stardew_coffee_bean_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_cranberries_gold:
+        item: 'ce:customcrops:stardew_cranberries_gold'
+        price: 1.8
+        daily-limit: 0
+      stardew_fiber_iridium:
+        item: 'ce:customcrops:stardew_fiber_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_green_bean_iridium:
+        item: 'ce:customcrops:stardew_green_bean_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_parsnip_iridium:
+        item: 'ce:customcrops:stardew_parsnip_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_summer_squash_iridium:
+        item: 'ce:customcrops:stardew_summer_squash_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_tea_leaves_iridium:
+        item: 'ce:customcrops:stardew_tea_leaves_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_tulip_iridium:
+        item: 'ce:customcrops:stardew_tulip_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_unmilled_rice_iridium:
+        item: 'ce:customcrops:stardew_unmilled_rice_iridium'
+        price: 1.8
+        daily-limit: 0
+      stardew_wheat_iridium:
+        item: 'ce:customcrops:stardew_wheat_iridium'
+        price: 1.8
+        daily-limit: 0
+      garlic_golden_star:
+        item: 'ce:customcrops:garlic_golden_star'
+        price: 1.76
+        daily-limit: 0
+      golden_tomato:
+        item: 'ce:customcrops:golden_tomato'
+        price: 1.76
+        daily-limit: 0
+      tomato_golden_star:
+        item: 'ce:customcrops:tomato_golden_star'
+        price: 1.76
+        daily-limit: 0
+      stardew_broccoli_gold:
+        item: 'ce:customcrops:stardew_broccoli_gold'
+        price: 1.68
+        daily-limit: 0
+      stardew_poppy:
+        item: 'ce:customcrops:stardew_poppy'
+        price: 1.68
+        daily-limit: 0
+      corn_silver_star:
+        item: 'ce:customcrops:corn_silver_star'
+        price: 1.65
+        daily-limit: 0
+      grape:
+        item: 'ce:customcrops:grape'
+        price: 1.65
+        daily-limit: 0
+      hop_silver_star:
+        item: 'ce:customcrops:hop_silver_star'
+        price: 1.65
+        daily-limit: 0
+      stardew_radish_silver:
+        item: 'ce:customcrops:stardew_radish_silver'
+        price: 1.62
+        daily-limit: 0
+      stardew_summer_spangle_silver:
+        item: 'ce:customcrops:stardew_summer_spangle_silver'
+        price: 1.62
+        daily-limit: 0
+      cabbage:
+        item: 'ce:customcrops:cabbage'
+        price: 1.54
+        daily-limit: 0
+      stardew_cactus_fruit_gold:
+        item: 'ce:customcrops:stardew_cactus_fruit_gold'
+        price: 1.5
+        daily-limit: 0
+      stardew_taro_root_silver:
+        item: 'ce:customcrops:stardew_taro_root_silver'
+        price: 1.5
+        daily-limit: 0
+      stardew_potato_silver:
+        item: 'ce:customcrops:stardew_potato_silver'
+        price: 1.44
+        daily-limit: 0
+      stardew_powdermelon_gold:
+        item: 'ce:customcrops:stardew_powdermelon_gold'
+        price: 1.44
+        daily-limit: 0
+      stardew_strawberry:
+        item: 'ce:customcrops:stardew_strawberry'
+        price: 1.44
+        daily-limit: 0
+      stardew_sunflower_silver:
+        item: 'ce:customcrops:stardew_sunflower_silver'
+        price: 1.44
+        daily-limit: 0
+      stardew_cranberries_silver:
+        item: 'ce:customcrops:stardew_cranberries_silver'
+        price: 1.35
+        daily-limit: 0
+      chinese_cabbage:
+        item: 'ce:customcrops:chinese_cabbage'
+        price: 1.32
+        daily-limit: 0
+      eggplant:
+        item: 'ce:customcrops:eggplant'
+        price: 1.32
+        daily-limit: 0
+      garlic_silver_star:
+        item: 'ce:customcrops:garlic_silver_star'
+        price: 1.32
+        daily-limit: 0
+      pepper:
+        item: 'ce:customcrops:pepper'
+        price: 1.32
+        daily-limit: 0
+      tomato_silver_star:
+        item: 'ce:customcrops:tomato_silver_star'
+        price: 1.32
+        daily-limit: 0
+      stardew_broccoli_silver:
+        item: 'ce:customcrops:stardew_broccoli_silver'
+        price: 1.26
+        daily-limit: 0
+      stardew_beet:
+        item: 'ce:customcrops:stardew_beet'
+        price: 1.2
+        daily-limit: 0
+      stardew_blue_jazz_gold:
+        item: 'ce:customcrops:stardew_blue_jazz_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_blueberry_gold:
+        item: 'ce:customcrops:stardew_blueberry_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_carrot_gold:
+        item: 'ce:customcrops:stardew_carrot_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_coffee_bean_gold:
+        item: 'ce:customcrops:stardew_coffee_bean_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_fiber_gold:
+        item: 'ce:customcrops:stardew_fiber_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_green_bean_gold:
+        item: 'ce:customcrops:stardew_green_bean_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_parsnip_gold:
+        item: 'ce:customcrops:stardew_parsnip_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_summer_squash_gold:
+        item: 'ce:customcrops:stardew_summer_squash_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_tea_leaves_gold:
+        item: 'ce:customcrops:stardew_tea_leaves_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_tulip_gold:
+        item: 'ce:customcrops:stardew_tulip_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_unmilled_rice_gold:
+        item: 'ce:customcrops:stardew_unmilled_rice_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_wheat_gold:
+        item: 'ce:customcrops:stardew_wheat_gold'
+        price: 1.2
+        daily-limit: 0
+      stardew_cactus_fruit_silver:
+        item: 'ce:customcrops:stardew_cactus_fruit_silver'
+        price: 1.12
+        daily-limit: 0
+      corn:
+        item: 'ce:customcrops:corn'
+        price: 1.1
+        daily-limit: 0
+      hop:
+        item: 'ce:customcrops:hop'
+        price: 1.1
+        daily-limit: 0
+      stardew_powdermelon_silver:
+        item: 'ce:customcrops:stardew_powdermelon_silver'
+        price: 1.08
+        daily-limit: 0
+      stardew_radish:
+        item: 'ce:customcrops:stardew_radish'
+        price: 1.08
+        daily-limit: 0
+      stardew_summer_spangle:
+        item: 'ce:customcrops:stardew_summer_spangle'
+        price: 1.08
+        daily-limit: 0
+      stardew_taro_root:
+        item: 'ce:customcrops:stardew_taro_root'
+        price: 1.0
+        daily-limit: 0
+      stardew_potato:
+        item: 'ce:customcrops:stardew_potato'
+        price: 0.96
+        daily-limit: 0
+      stardew_sunflower:
+        item: 'ce:customcrops:stardew_sunflower'
+        price: 0.96
+        daily-limit: 0
+      stardew_blue_jazz_silver:
+        item: 'ce:customcrops:stardew_blue_jazz_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_blueberry_silver:
+        item: 'ce:customcrops:stardew_blueberry_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_carrot_silver:
+        item: 'ce:customcrops:stardew_carrot_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_coffee_bean_silver:
+        item: 'ce:customcrops:stardew_coffee_bean_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_cranberries:
+        item: 'ce:customcrops:stardew_cranberries'
+        price: 0.9
+        daily-limit: 0
+      stardew_fiber_silver:
+        item: 'ce:customcrops:stardew_fiber_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_green_bean_silver:
+        item: 'ce:customcrops:stardew_green_bean_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_parsnip_silver:
+        item: 'ce:customcrops:stardew_parsnip_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_summer_squash_silver:
+        item: 'ce:customcrops:stardew_summer_squash_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_tea_leaves_silver:
+        item: 'ce:customcrops:stardew_tea_leaves_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_tulip_silver:
+        item: 'ce:customcrops:stardew_tulip_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_unmilled_rice_silver:
+        item: 'ce:customcrops:stardew_unmilled_rice_silver'
+        price: 0.9
+        daily-limit: 0
+      stardew_wheat_silver:
+        item: 'ce:customcrops:stardew_wheat_silver'
+        price: 0.9
+        daily-limit: 0
+      garlic:
+        item: 'ce:customcrops:garlic'
+        price: 0.88
+        daily-limit: 0
+      tomato:
+        item: 'ce:customcrops:tomato'
+        price: 0.88
+        daily-limit: 0
+      stardew_broccoli:
+        item: 'ce:customcrops:stardew_broccoli'
+        price: 0.84
+        daily-limit: 0
+      stardew_cactus_fruit:
+        item: 'ce:customcrops:stardew_cactus_fruit'
+        price: 0.75
+        daily-limit: 0
+      stardew_powdermelon:
+        item: 'ce:customcrops:stardew_powdermelon'
+        price: 0.72
+        daily-limit: 0
+      stardew_blue_jazz:
+        item: 'ce:customcrops:stardew_blue_jazz'
+        price: 0.6
+        daily-limit: 0
+      stardew_blueberry:
+        item: 'ce:customcrops:stardew_blueberry'
+        price: 0.6
+        daily-limit: 0
+      stardew_carrot:
+        item: 'ce:customcrops:stardew_carrot'
+        price: 0.6
+        daily-limit: 0
+      stardew_coffee_bean:
+        item: 'ce:customcrops:stardew_coffee_bean'
+        price: 0.6
+        daily-limit: 0
+      stardew_fiber:
+        item: 'ce:customcrops:stardew_fiber'
+        price: 0.6
+        daily-limit: 0
+      stardew_green_bean:
+        item: 'ce:customcrops:stardew_green_bean'
+        price: 0.6
+        daily-limit: 0
+      stardew_parsnip:
+        item: 'ce:customcrops:stardew_parsnip'
+        price: 0.6
+        daily-limit: 0
+      stardew_summer_squash:
+        item: 'ce:customcrops:stardew_summer_squash'
+        price: 0.6
+        daily-limit: 0
+      stardew_tea_leaves:
+        item: 'ce:customcrops:stardew_tea_leaves'
+        price: 0.6
+        daily-limit: 0
+      stardew_tulip:
+        item: 'ce:customcrops:stardew_tulip'
+        price: 0.6
+        daily-limit: 0
+      stardew_unmilled_rice:
+        item: 'ce:customcrops:stardew_unmilled_rice'
+        price: 0.6
+        daily-limit: 0
+      stardew_wheat:
+        item: 'ce:customcrops:stardew_wheat'
+        price: 0.6
+        daily-limit: 0
+
+  vanilla_sale:
+    type: SALE
+    title: '<gradient:#93C5FD:#1D4ED8><bold>原版出售</bold></gradient>'
+    icon: 'minecraft:copper_ingot'
+    items:
+      bamboo:
+        item: 'minecraft:bamboo'
+        price: 0.4
+      carrot:
+        item: 'minecraft:carrot'
+        price: 0.4
+      coal:
+        item: 'minecraft:coal'
+        price: 2.0
+      copper_ingot:
+        item: 'minecraft:copper_ingot'
+        price: 3.2
+      iron_ingot:
+        item: 'minecraft:iron_ingot'
+        price: 4.0
+      potato:
+        item: 'minecraft:potato'
+        price: 0.4
+      sugar_cane:
+        item: 'minecraft:sugar_cane'
+        price: 0.4
+      wheat_seeds:
+        item: 'minecraft:wheat_seeds'
+        price: 0.4
+
+
+  building_sale:
+    type: SALE
+    title: '<gradient:#E0E7FF:#6366F1><bold>建 材 商 店</bold></gradient>'
+    icon: 'minecraft:bricks'
+    items:
+      white_stained_glass:
+        item: 'minecraft:white_stained_glass'
+        price: 0.01
+      orange_stained_glass:
+        item: 'minecraft:orange_stained_glass'
+        price: 0.01
+      magenta_stained_glass:
+        item: 'minecraft:magenta_stained_glass'
+        price: 0.01
+      light_blue_stained_glass:
+        item: 'minecraft:light_blue_stained_glass'
+        price: 0.01
+      yellow_stained_glass:
+        item: 'minecraft:yellow_stained_glass'
+        price: 0.01
+      lime_stained_glass:
+        item: 'minecraft:lime_stained_glass'
+        price: 0.01
+      pink_stained_glass:
+        item: 'minecraft:pink_stained_glass'
+        price: 0.01
+      gray_stained_glass:
+        item: 'minecraft:gray_stained_glass'
+        price: 0.01
+      light_gray_stained_glass:
+        item: 'minecraft:light_gray_stained_glass'
+        price: 0.01
+      cyan_stained_glass:
+        item: 'minecraft:cyan_stained_glass'
+        price: 0.01
+      purple_stained_glass:
+        item: 'minecraft:purple_stained_glass'
+        price: 0.01
+      blue_stained_glass:
+        item: 'minecraft:blue_stained_glass'
+        price: 0.01
+      brown_stained_glass:
+        item: 'minecraft:brown_stained_glass'
+        price: 0.01
+      green_stained_glass:
+        item: 'minecraft:green_stained_glass'
+        price: 0.01
+      red_stained_glass:
+        item: 'minecraft:red_stained_glass'
+        price: 0.01
+      black_stained_glass:
+        item: 'minecraft:black_stained_glass'
+        price: 0.01
+      sand:
+        item: 'minecraft:sand'
+        price: 0.01
+      white_concrete:
+        item: 'minecraft:white_concrete'
+        price: 0.01
+      orange_concrete:
+        item: 'minecraft:orange_concrete'
+        price: 0.01
+      magenta_concrete:
+        item: 'minecraft:magenta_concrete'
+        price: 0.01
+      light_blue_concrete:
+        item: 'minecraft:light_blue_concrete'
+        price: 0.01
+      yellow_concrete:
+        item: 'minecraft:yellow_concrete'
+        price: 0.01
+      lime_concrete:
+        item: 'minecraft:lime_concrete'
+        price: 0.01
+      pink_concrete:
+        item: 'minecraft:pink_concrete'
+        price: 0.01
+      gray_concrete:
+        item: 'minecraft:gray_concrete'
+        price: 0.01
+      light_gray_concrete:
+        item: 'minecraft:light_gray_concrete'
+        price: 0.01
+      cyan_concrete:
+        item: 'minecraft:cyan_concrete'
+        price: 0.01
+      purple_concrete:
+        item: 'minecraft:purple_concrete'
+        price: 0.01
+      blue_concrete:
+        item: 'minecraft:blue_concrete'
+        price: 0.01
+      brown_concrete:
+        item: 'minecraft:brown_concrete'
+        price: 0.01
+      green_concrete:
+        item: 'minecraft:green_concrete'
+        price: 0.01
+      red_concrete:
+        item: 'minecraft:red_concrete'
+        price: 0.01
+      black_concrete:
+        item: 'minecraft:black_concrete'
+        price: 0.01
+      white_terracotta:
+        item: 'minecraft:white_terracotta'
+        price: 0.01
+      orange_terracotta:
+        item: 'minecraft:orange_terracotta'
+        price: 0.01
+      magenta_terracotta:
+        item: 'minecraft:magenta_terracotta'
+        price: 0.01
+      light_blue_terracotta:
+        item: 'minecraft:light_blue_terracotta'
+        price: 0.01
+      yellow_terracotta:
+        item: 'minecraft:yellow_terracotta'
+        price: 0.01
+      lime_terracotta:
+        item: 'minecraft:lime_terracotta'
+        price: 0.01
+      pink_terracotta:
+        item: 'minecraft:pink_terracotta'
+        price: 0.01
+      gray_terracotta:
+        item: 'minecraft:gray_terracotta'
+        price: 0.01
+      light_gray_terracotta:
+        item: 'minecraft:light_gray_terracotta'
+        price: 0.01
+      cyan_terracotta:
+        item: 'minecraft:cyan_terracotta'
+        price: 0.01
+      purple_terracotta:
+        item: 'minecraft:purple_terracotta'
+        price: 0.01
+      blue_terracotta:
+        item: 'minecraft:blue_terracotta'
+        price: 0.01
+      brown_terracotta:
+        item: 'minecraft:brown_terracotta'
+        price: 0.01
+      green_terracotta:
+        item: 'minecraft:green_terracotta'
+        price: 0.01
+      red_terracotta:
+        item: 'minecraft:red_terracotta'
+        price: 0.01
+      black_terracotta:
+        item: 'minecraft:black_terracotta'
+        price: 0.01
+      granite:
+        item: 'minecraft:granite'
+        price: 0.01
+      diorite:
+        item: 'minecraft:diorite'
+        price: 0.01
+      andesite:
+        item: 'minecraft:andesite'
+        price: 0.01
+      bricks:
+        item: 'minecraft:bricks'
+        price: 0.01

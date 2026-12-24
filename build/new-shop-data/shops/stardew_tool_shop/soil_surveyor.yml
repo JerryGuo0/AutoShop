@@ -1,0 +1,6 @@
+order: 4
+name: 土壤检测仪
+items:
+  soil_surveyor:
+    item: ce:customcrops:soil_surveyor
+    price: 300.0

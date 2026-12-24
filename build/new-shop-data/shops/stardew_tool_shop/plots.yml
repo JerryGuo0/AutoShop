@@ -1,0 +1,6 @@
+order: 1
+name: 种植盆
+items:
+  dry_pot:
+    item: ce:customcrops:dry_pot
+    price: 200.0

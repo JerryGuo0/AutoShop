@@ -1,0 +1,51 @@
+order: 6
+name: 全年种子
+items:
+  cabbage_seeds:
+    item: ce:customcrops:cabbage_seeds
+    price: 0.3
+  chinese_cabbage_seeds:
+    item: ce:customcrops:chinese_cabbage_seeds
+    price: 0.3
+  corn_seeds:
+    item: ce:customcrops:corn_seeds
+    price: 0.3
+  eggplant_seeds:
+    item: ce:customcrops:eggplant_seeds
+    price: 0.3
+  garlic_seeds:
+    item: ce:customcrops:garlic_seeds
+    price: 0.3
+  grape_seeds:
+    item: ce:customcrops:grape_seeds
+    price: 0.3
+  hop_seeds:
+    item: ce:customcrops:hop_seeds
+    price: 0.3
+  pepper_seeds:
+    item: ce:customcrops:pepper_seeds
+    price: 0.3
+  pineapple_seeds:
+    item: ce:customcrops:pineapple_seeds
+    price: 0.3
+  pitaya_seeds:
+    item: ce:customcrops:pitaya_seeds
+    price: 0.3
+  stardew_ancient_fruit_seeds:
+    item: ce:customcrops:stardew_ancient_fruit_seeds
+    price: 0.3
+  stardew_cactus_fruit_seeds:
+    item: ce:customcrops:stardew_cactus_fruit_seeds
+    price: 0.3
+  stardew_fiber_seeds:
+    item: ce:customcrops:stardew_fiber_seeds
+    price: 0.3
+  stardew_sweet_gem_berry_seeds:
+    item: ce:customcrops:stardew_sweet_gem_berry_seeds
+    price: 0.3
+  stardew_taro_root_seeds:
+    item: ce:customcrops:stardew_taro_root_seeds
+    price: 0.3
+  stardew_tea_leaves_seeds:
+    item: ce:customcrops:stardew_tea_leaves_seeds
+    price: 0.3

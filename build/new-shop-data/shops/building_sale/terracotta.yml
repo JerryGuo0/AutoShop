@@ -1,0 +1,51 @@
+order: 6
+name: 陶瓦
+items:
+  white_terracotta:
+    item: minecraft:white_terracotta
+    price: 0.01
+  orange_terracotta:
+    item: minecraft:orange_terracotta
+    price: 0.01
+  magenta_terracotta:
+    item: minecraft:magenta_terracotta
+    price: 0.01
+  light_blue_terracotta:
+    item: minecraft:light_blue_terracotta
+    price: 0.01
+  yellow_terracotta:
+    item: minecraft:yellow_terracotta
+    price: 0.01
+  lime_terracotta:
+    item: minecraft:lime_terracotta
+    price: 0.01
+  pink_terracotta:
+    item: minecraft:pink_terracotta
+    price: 0.01
+  gray_terracotta:
+    item: minecraft:gray_terracotta
+    price: 0.01
+  light_gray_terracotta:
+    item: minecraft:light_gray_terracotta
+    price: 0.01
+  cyan_terracotta:
+    item: minecraft:cyan_terracotta
+    price: 0.01
+  purple_terracotta:
+    item: minecraft:purple_terracotta
+    price: 0.01
+  blue_terracotta:
+    item: minecraft:blue_terracotta
+    price: 0.01
+  brown_terracotta:
+    item: minecraft:brown_terracotta
+    price: 0.01
+  green_terracotta:
+    item: minecraft:green_terracotta
+    price: 0.01
+  red_terracotta:
+    item: minecraft:red_terracotta
+    price: 0.01
+  black_terracotta:
+    item: minecraft:black_terracotta
+    price: 0.01

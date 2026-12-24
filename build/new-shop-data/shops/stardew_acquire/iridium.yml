@@ -1,0 +1,143 @@
+order: 2
+name: 铱星作物
+items:
+  stardew_sweet_gem_berry_iridium:
+    item: ce:customcrops:stardew_sweet_gem_berry_iridium
+    price: 90.0
+    daily-limit: 0
+  stardew_starfruit_iridium:
+    item: ce:customcrops:stardew_starfruit_iridium
+    price: 27.0
+    daily-limit: 0
+  stardew_ancient_fruit_iridium:
+    item: ce:customcrops:stardew_ancient_fruit_iridium
+    price: 16.5
+    daily-limit: 0
+  stardew_pumpkin_iridium:
+    item: ce:customcrops:stardew_pumpkin_iridium
+    price: 11.52
+    daily-limit: 0
+  stardew_fairy_rose_iridium:
+    item: ce:customcrops:stardew_fairy_rose_iridium
+    price: 10.44
+    daily-limit: 0
+  stardew_melon_iridium:
+    item: ce:customcrops:stardew_melon_iridium
+    price: 9.0
+    daily-limit: 0
+  stardew_rhubarb_iridium:
+    item: ce:customcrops:stardew_rhubarb_iridium
+    price: 7.92
+    daily-limit: 0
+  stardew_cauliflower_iridium:
+    item: ce:customcrops:stardew_cauliflower_iridium
+    price: 6.3
+    daily-limit: 0
+  stardew_artichoke_iridium:
+    item: ce:customcrops:stardew_artichoke_iridium
+    price: 5.76
+    daily-limit: 0
+  stardew_yam_iridium:
+    item: ce:customcrops:stardew_yam_iridium
+    price: 5.76
+    daily-limit: 0
+  stardew_amaranth_iridium:
+    item: ce:customcrops:stardew_amaranth_iridium
+    price: 5.4
+    daily-limit: 0
+  stardew_poppy_iridium:
+    item: ce:customcrops:stardew_poppy_iridium
+    price: 5.04
+    daily-limit: 0
+  stardew_strawberry_iridium:
+    item: ce:customcrops:stardew_strawberry_iridium
+    price: 4.32
+    daily-limit: 0
+  stardew_beet_iridium:
+    item: ce:customcrops:stardew_beet_iridium
+    price: 3.6
+    daily-limit: 0
+  stardew_radish_iridium:
+    item: ce:customcrops:stardew_radish_iridium
+    price: 3.24
+    daily-limit: 0
+  stardew_summer_spangle_iridium:
+    item: ce:customcrops:stardew_summer_spangle_iridium
+    price: 3.24
+    daily-limit: 0
+  stardew_taro_root_iridium:
+    item: ce:customcrops:stardew_taro_root_iridium
+    price: 3.0
+    daily-limit: 0
+  stardew_potato_iridium:
+    item: ce:customcrops:stardew_potato_iridium
+    price: 2.88
+    daily-limit: 0
+  stardew_sunflower_iridium:
+    item: ce:customcrops:stardew_sunflower_iridium
+    price: 2.88
+    daily-limit: 0
+  stardew_cranberries_iridium:
+    item: ce:customcrops:stardew_cranberries_iridium
+    price: 2.7
+    daily-limit: 0
+  stardew_broccoli_iridium:
+    item: ce:customcrops:stardew_broccoli_iridium
+    price: 2.52
+    daily-limit: 0
+  stardew_cactus_fruit_iridium:
+    item: ce:customcrops:stardew_cactus_fruit_iridium
+    price: 2.25
+    daily-limit: 0
+  stardew_powdermelon_iridium:
+    item: ce:customcrops:stardew_powdermelon_iridium
+    price: 2.16
+    daily-limit: 0
+  stardew_blue_jazz_iridium:
+    item: ce:customcrops:stardew_blue_jazz_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_blueberry_iridium:
+    item: ce:customcrops:stardew_blueberry_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_carrot_iridium:
+    item: ce:customcrops:stardew_carrot_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_coffee_bean_iridium:
+    item: ce:customcrops:stardew_coffee_bean_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_fiber_iridium:
+    item: ce:customcrops:stardew_fiber_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_green_bean_iridium:
+    item: ce:customcrops:stardew_green_bean_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_parsnip_iridium:
+    item: ce:customcrops:stardew_parsnip_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_summer_squash_iridium:
+    item: ce:customcrops:stardew_summer_squash_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_tea_leaves_iridium:
+    item: ce:customcrops:stardew_tea_leaves_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_tulip_iridium:
+    item: ce:customcrops:stardew_tulip_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_unmilled_rice_iridium:
+    item: ce:customcrops:stardew_unmilled_rice_iridium
+    price: 1.8
+    daily-limit: 0
+  stardew_wheat_iridium:
+    item: ce:customcrops:stardew_wheat_iridium
+    price: 1.8
+    daily-limit: 0

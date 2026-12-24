@@ -1,0 +1,6 @@
+order: 5
+name: 春/秋种子
+items:
+  tomato_seeds:
+    item: ce:customcrops:tomato_seeds
+    price: 0.3

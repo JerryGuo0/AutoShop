@@ -1,0 +1,36 @@
+order: 1
+name: 春季种子
+items:
+  stardew_blue_jazz_seeds:
+    item: ce:customcrops:stardew_blue_jazz_seeds
+    price: 0.3
+  stardew_carrot_seeds:
+    item: ce:customcrops:stardew_carrot_seeds
+    price: 0.3
+  stardew_cauliflower_seeds:
+    item: ce:customcrops:stardew_cauliflower_seeds
+    price: 0.3
+  stardew_coffee_bean_seeds:
+    item: ce:customcrops:stardew_coffee_bean_seeds
+    price: 0.3
+  stardew_green_bean_seeds:
+    item: ce:customcrops:stardew_green_bean_seeds
+    price: 0.3
+  stardew_parsnip_seeds:
+    item: ce:customcrops:stardew_parsnip_seeds
+    price: 0.3
+  stardew_potato_seeds:
+    item: ce:customcrops:stardew_potato_seeds
+    price: 0.3
+  stardew_rhubarb_seeds:
+    item: ce:customcrops:stardew_rhubarb_seeds
+    price: 0.3
+  stardew_strawberry_seeds:
+    item: ce:customcrops:stardew_strawberry_seeds
+    price: 0.3
+  stardew_tulip_seeds:
+    item: ce:customcrops:stardew_tulip_seeds
+    price: 0.3
+  stardew_unmilled_rice_seeds:
+    item: ce:customcrops:stardew_unmilled_rice_seeds
+    price: 0.3

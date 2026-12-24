@@ -1,0 +1,30 @@
+order: 2
+name: 夏季种子
+items:
+  stardew_blueberry_seeds:
+    item: ce:customcrops:stardew_blueberry_seeds
+    price: 0.3
+  stardew_melon_seeds:
+    item: ce:customcrops:stardew_melon_seeds
+    price: 0.3
+  stardew_poppy_seeds:
+    item: ce:customcrops:stardew_poppy_seeds
+    price: 0.3
+  stardew_radish_seeds:
+    item: ce:customcrops:stardew_radish_seeds
+    price: 0.3
+  stardew_starfruit_seeds:
+    item: ce:customcrops:stardew_starfruit_seeds
+    price: 0.3
+  stardew_summer_spangle_seeds:
+    item: ce:customcrops:stardew_summer_spangle_seeds
+    price: 0.3
+  stardew_summer_squash_seeds:
+    item: ce:customcrops:stardew_summer_squash_seeds
+    price: 0.3
+  stardew_sunflower_seeds:
+    item: ce:customcrops:stardew_sunflower_seeds
+    price: 0.3
+  stardew_wheat_seeds:
+    item: ce:customcrops:stardew_wheat_seeds
+    price: 0.3

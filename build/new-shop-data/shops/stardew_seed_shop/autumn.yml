@@ -1,0 +1,27 @@
+order: 3
+name: 秋季种子
+items:
+  stardew_amaranth_seeds:
+    item: ce:customcrops:stardew_amaranth_seeds
+    price: 0.3
+  stardew_artichoke_seeds:
+    item: ce:customcrops:stardew_artichoke_seeds
+    price: 0.3
+  stardew_beet_seeds:
+    item: ce:customcrops:stardew_beet_seeds
+    price: 0.3
+  stardew_broccoli_seeds:
+    item: ce:customcrops:stardew_broccoli_seeds
+    price: 0.3
+  stardew_cranberries_seeds:
+    item: ce:customcrops:stardew_cranberries_seeds
+    price: 0.3
+  stardew_fairy_rose_seeds:
+    item: ce:customcrops:stardew_fairy_rose_seeds
+    price: 0.3
+  stardew_pumpkin_seeds:
+    item: ce:customcrops:stardew_pumpkin_seeds
+    price: 0.3
+  stardew_yam_seeds:
+    item: ce:customcrops:stardew_yam_seeds
+    price: 0.3

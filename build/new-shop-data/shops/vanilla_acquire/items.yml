@@ -1,0 +1,103 @@
+order: 1
+name: 物品
+items:
+  ancient_debris:
+    item: minecraft:ancient_debris
+    price: 3.0
+    daily-limit: 0
+  diamond:
+    item: minecraft:diamond
+    price: 2.0
+    daily-limit: 0
+  amethyst_shard:
+    item: minecraft:amethyst_shard
+    price: 1.8
+    daily-limit: 0
+  gold_ingot:
+    item: minecraft:gold_ingot
+    price: 1.4
+    daily-limit: 0
+  iron_ingot:
+    item: minecraft:iron_ingot
+    price: 1.0
+    daily-limit: 0
+  quartz:
+    item: minecraft:quartz
+    price: 1.0
+    daily-limit: 0
+  copper_ingot:
+    item: minecraft:copper_ingot
+    price: 0.8
+    daily-limit: 0
+  lapis_lazuli:
+    item: minecraft:lapis_lazuli
+    price: 0.6
+    daily-limit: 0
+  coal:
+    item: minecraft:coal
+    price: 0.5
+    daily-limit: 0
+  redstone:
+    item: minecraft:redstone
+    price: 0.5
+    daily-limit: 0
+  bamboo:
+    item: minecraft:bamboo
+    price: 0.1
+    daily-limit: 0
+  beetroot:
+    item: minecraft:beetroot
+    price: 0.1
+    daily-limit: 0
+  brown_mushroom:
+    item: minecraft:brown_mushroom
+    price: 0.1
+    daily-limit: 0
+  cactus:
+    item: minecraft:cactus
+    price: 0.1
+    daily-limit: 0
+  carrot:
+    item: minecraft:carrot
+    price: 0.1
+    daily-limit: 0
+  cocoa_beans:
+    item: minecraft:cocoa_beans
+    price: 0.1
+    daily-limit: 0
+  kelp:
+    item: minecraft:kelp
+    price: 0.1
+    daily-limit: 0
+  melon_slice:
+    item: minecraft:melon_slice
+    price: 0.1
+    daily-limit: 0
+  nether_wart:
+    item: minecraft:nether_wart
+    price: 0.1
+    daily-limit: 0
+  potato:
+    item: minecraft:potato
+    price: 0.1
+    daily-limit: 0
+  pumpkin:
+    item: minecraft:pumpkin
+    price: 0.1
+    daily-limit: 0
+  red_mushroom:
+    item: minecraft:red_mushroom
+    price: 0.1
+    daily-limit: 0
+  sugar_cane:
+    item: minecraft:sugar_cane
+    price: 0.1
+    daily-limit: 0
+  sweet_berries:
+    item: minecraft:sweet_berries
+    price: 0.1
+    daily-limit: 0
+  wheat:
+    item: minecraft:wheat
+    price: 0.1
+    daily-limit: 0

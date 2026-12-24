@@ -1,0 +1,6 @@
+order: 4
+name: 冬季种子
+items:
+  stardew_powdermelon_seeds:
+    item: ce:customcrops:stardew_powdermelon_seeds
+    price: 0.3

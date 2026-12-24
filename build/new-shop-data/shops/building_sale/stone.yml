@@ -1,0 +1,12 @@
+order: 5
+name: 石材
+items:
+  granite:
+    item: minecraft:granite
+    price: 0.01
+  diorite:
+    item: minecraft:diorite
+    price: 0.01
+  andesite:
+    item: minecraft:andesite
+    price: 0.01

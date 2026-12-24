@@ -1,0 +1,291 @@
+order: 3
+name: 普通作物
+items:
+  stardew_sweet_gem_berry:
+    item: ce:customcrops:stardew_sweet_gem_berry
+    price: 30.0
+    daily-limit: 0
+  stardew_starfruit:
+    item: ce:customcrops:stardew_starfruit
+    price: 9.0
+    daily-limit: 0
+  gigantic_pineapple:
+    item: ce:customcrops:gigantic_pineapple
+    price: 7.92
+    daily-limit: 0
+  pitaya_golden_star:
+    item: ce:customcrops:pitaya_golden_star
+    price: 6.16
+    daily-limit: 0
+  stardew_ancient_fruit:
+    item: ce:customcrops:stardew_ancient_fruit
+    price: 5.5
+    daily-limit: 0
+  pineapple_golden_star:
+    item: ce:customcrops:pineapple_golden_star
+    price: 5.28
+    daily-limit: 0
+  gigantic_cabbage:
+    item: ce:customcrops:gigantic_cabbage
+    price: 4.62
+    daily-limit: 0
+  pitaya_silver_star:
+    item: ce:customcrops:pitaya_silver_star
+    price: 4.62
+    daily-limit: 0
+  pineapple_silver_star:
+    item: ce:customcrops:pineapple_silver_star
+    price: 3.96
+    daily-limit: 0
+  stardew_pumpkin:
+    item: ce:customcrops:stardew_pumpkin
+    price: 3.84
+    daily-limit: 0
+  stardew_fairy_rose:
+    item: ce:customcrops:stardew_fairy_rose
+    price: 3.48
+    daily-limit: 0
+  grape_golden_star:
+    item: ce:customcrops:grape_golden_star
+    price: 3.3
+    daily-limit: 0
+  cabbage_golden_star:
+    item: ce:customcrops:cabbage_golden_star
+    price: 3.08
+    daily-limit: 0
+  pitaya:
+    item: ce:customcrops:pitaya
+    price: 3.08
+    daily-limit: 0
+  stardew_melon:
+    item: ce:customcrops:stardew_melon
+    price: 3.0
+    daily-limit: 0
+  chinese_cabbage_golden_star:
+    item: ce:customcrops:chinese_cabbage_golden_star
+    price: 2.64
+    daily-limit: 0
+  eggplant_golden_star:
+    item: ce:customcrops:eggplant_golden_star
+    price: 2.64
+    daily-limit: 0
+  gigantic_tomato:
+    item: ce:customcrops:gigantic_tomato
+    price: 2.64
+    daily-limit: 0
+  pepper_golden_star:
+    item: ce:customcrops:pepper_golden_star
+    price: 2.64
+    daily-limit: 0
+  pineapple:
+    item: ce:customcrops:pineapple
+    price: 2.64
+    daily-limit: 0
+  stardew_rhubarb:
+    item: ce:customcrops:stardew_rhubarb
+    price: 2.64
+    daily-limit: 0
+  grape_silver_star:
+    item: ce:customcrops:grape_silver_star
+    price: 2.47
+    daily-limit: 0
+  cabbage_silver_star:
+    item: ce:customcrops:cabbage_silver_star
+    price: 2.31
+    daily-limit: 0
+  corn_golden_star:
+    item: ce:customcrops:corn_golden_star
+    price: 2.2
+    daily-limit: 0
+  hop_golden_star:
+    item: ce:customcrops:hop_golden_star
+    price: 2.2
+    daily-limit: 0
+  stardew_cauliflower:
+    item: ce:customcrops:stardew_cauliflower
+    price: 2.1
+    daily-limit: 0
+  chinese_cabbage_silver_star:
+    item: ce:customcrops:chinese_cabbage_silver_star
+    price: 1.98
+    daily-limit: 0
+  eggplant_silver_star:
+    item: ce:customcrops:eggplant_silver_star
+    price: 1.98
+    daily-limit: 0
+  pepper_silver_star:
+    item: ce:customcrops:pepper_silver_star
+    price: 1.98
+    daily-limit: 0
+  stardew_artichoke:
+    item: ce:customcrops:stardew_artichoke
+    price: 1.92
+    daily-limit: 0
+  stardew_yam:
+    item: ce:customcrops:stardew_yam
+    price: 1.92
+    daily-limit: 0
+  stardew_amaranth:
+    item: ce:customcrops:stardew_amaranth
+    price: 1.8
+    daily-limit: 0
+  garlic_golden_star:
+    item: ce:customcrops:garlic_golden_star
+    price: 1.76
+    daily-limit: 0
+  golden_tomato:
+    item: ce:customcrops:golden_tomato
+    price: 1.76
+    daily-limit: 0
+  tomato_golden_star:
+    item: ce:customcrops:tomato_golden_star
+    price: 1.76
+    daily-limit: 0
+  stardew_poppy:
+    item: ce:customcrops:stardew_poppy
+    price: 1.68
+    daily-limit: 0
+  corn_silver_star:
+    item: ce:customcrops:corn_silver_star
+    price: 1.65
+    daily-limit: 0
+  grape:
+    item: ce:customcrops:grape
+    price: 1.65
+    daily-limit: 0
+  hop_silver_star:
+    item: ce:customcrops:hop_silver_star
+    price: 1.65
+    daily-limit: 0
+  cabbage:
+    item: ce:customcrops:cabbage
+    price: 1.54
+    daily-limit: 0
+  stardew_strawberry:
+    item: ce:customcrops:stardew_strawberry
+    price: 1.44
+    daily-limit: 0
+  chinese_cabbage:
+    item: ce:customcrops:chinese_cabbage
+    price: 1.32
+    daily-limit: 0
+  eggplant:
+    item: ce:customcrops:eggplant
+    price: 1.32
+    daily-limit: 0
+  garlic_silver_star:
+    item: ce:customcrops:garlic_silver_star
+    price: 1.32
+    daily-limit: 0
+  pepper:
+    item: ce:customcrops:pepper
+    price: 1.32
+    daily-limit: 0
+  tomato_silver_star:
+    item: ce:customcrops:tomato_silver_star
+    price: 1.32
+    daily-limit: 0
+  stardew_beet:
+    item: ce:customcrops:stardew_beet
+    price: 1.2
+    daily-limit: 0
+  corn:
+    item: ce:customcrops:corn
+    price: 1.1
+    daily-limit: 0
+  hop:
+    item: ce:customcrops:hop
+    price: 1.1
+    daily-limit: 0
+  stardew_radish:
+    item: ce:customcrops:stardew_radish
+    price: 1.08
+    daily-limit: 0
+  stardew_summer_spangle:
+    item: ce:customcrops:stardew_summer_spangle
+    price: 1.08
+    daily-limit: 0
+  stardew_taro_root:
+    item: ce:customcrops:stardew_taro_root
+    price: 1.0
+    daily-limit: 0
+  stardew_potato:
+    item: ce:customcrops:stardew_potato
+    price: 0.96
+    daily-limit: 0
+  stardew_sunflower:
+    item: ce:customcrops:stardew_sunflower
+    price: 0.96
+    daily-limit: 0
+  stardew_cranberries:
+    item: ce:customcrops:stardew_cranberries
+    price: 0.9
+    daily-limit: 0
+  garlic:
+    item: ce:customcrops:garlic
+    price: 0.88
+    daily-limit: 0
+  tomato:
+    item: ce:customcrops:tomato
+    price: 0.88
+    daily-limit: 0
+  stardew_broccoli:
+    item: ce:customcrops:stardew_broccoli
+    price: 0.84
+    daily-limit: 0
+  stardew_cactus_fruit:
+    item: ce:customcrops:stardew_cactus_fruit
+    price: 0.75
+    daily-limit: 0
+  stardew_powdermelon:
+    item: ce:customcrops:stardew_powdermelon
+    price: 0.72
+    daily-limit: 0
+  stardew_blue_jazz:
+    item: ce:customcrops:stardew_blue_jazz
+    price: 0.6
+    daily-limit: 0
+  stardew_blueberry:
+    item: ce:customcrops:stardew_blueberry
+    price: 0.6
+    daily-limit: 0
+  stardew_carrot:
+    item: ce:customcrops:stardew_carrot
+    price: 0.6
+    daily-limit: 0
+  stardew_coffee_bean:
+    item: ce:customcrops:stardew_coffee_bean
+    price: 0.6
+    daily-limit: 0
+  stardew_fiber:
+    item: ce:customcrops:stardew_fiber
+    price: 0.6
+    daily-limit: 0
+  stardew_green_bean:
+    item: ce:customcrops:stardew_green_bean
+    price: 0.6
+    daily-limit: 0
+  stardew_parsnip:
+    item: ce:customcrops:stardew_parsnip
+    price: 0.6
+    daily-limit: 0
+  stardew_summer_squash:
+    item: ce:customcrops:stardew_summer_squash
+    price: 0.6
+    daily-limit: 0
+  stardew_tea_leaves:
+    item: ce:customcrops:stardew_tea_leaves
+    price: 0.6
+    daily-limit: 0
+  stardew_tulip:
+    item: ce:customcrops:stardew_tulip
+    price: 0.6
+    daily-limit: 0
+  stardew_unmilled_rice:
+    item: ce:customcrops:stardew_unmilled_rice
+    price: 0.6
+    daily-limit: 0
+  stardew_wheat:
+    item: ce:customcrops:stardew_wheat
+    price: 0.6
+    daily-limit: 0

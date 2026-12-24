@@ -1,0 +1,27 @@
+order: 1
+name: 物品
+items:
+  bamboo:
+    item: minecraft:bamboo
+    price: 0.4
+  carrot:
+    item: minecraft:carrot
+    price: 0.4
+  coal:
+    item: minecraft:coal
+    price: 2.0
+  copper_ingot:
+    item: minecraft:copper_ingot
+    price: 3.2
+  iron_ingot:
+    item: minecraft:iron_ingot
+    price: 4.0
+  potato:
+    item: minecraft:potato
+    price: 0.4
+  sugar_cane:
+    item: minecraft:sugar_cane
+    price: 0.4
+  wheat_seeds:
+    item: minecraft:wheat_seeds
+    price: 0.4

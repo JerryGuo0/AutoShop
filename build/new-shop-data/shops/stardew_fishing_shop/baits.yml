@@ -1,0 +1,15 @@
+order: 2
+name: 鱼饵
+items:
+  simple_bait:
+    item: cf:simple_bait
+    price: 5.0
+  magnetic_bait:
+    item: cf:magnetic_bait
+    price: 15.0
+  wild_bait:
+    item: cf:wild_bait
+    price: 30.0
+  book:
+    item: minecraft:book
+    price: 10.0

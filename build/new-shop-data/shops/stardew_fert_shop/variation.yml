@@ -1,0 +1,12 @@
+order: 3
+name: 变异肥料
+items:
+  variation_1:
+    item: ce:customcrops:variation_1
+    price: 300.0
+  variation_2:
+    item: ce:customcrops:variation_2
+    price: 900.0
+  variation_3:
+    item: ce:customcrops:variation_3
+    price: 2700.0

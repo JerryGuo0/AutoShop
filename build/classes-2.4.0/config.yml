@@ -1,0 +1,14 @@
+settings:
+  # 如果为 true，原版收购条目不会接受 CraftEngine/Slimefun 自定义物品，
+  # 防止玩家把自定义物品当作同材质的原版物品出售。
+  reject-custom-as-vanilla: true
+  # VIP收购加成。VIP身份通过权限节点判断，可把节点授予LuckPerms的vip组。
+  vip:
+    enabled: true
+    permission: autoshop.vip
+    # VIP每日收购金币上限倍率
+    daily-money-multiplier: 2.0
+    # VIP每日收购物品数量上限倍率
+    daily-items-multiplier: 2.0
+    # VIP收购单价倍率；1.0为不改变单价，2.0为单价翻倍
+    price-multiplier: 1.0

@@ -1,0 +1,6 @@
+order: 5
+name: 温室玻璃
+items:
+  greenhouse_glass:
+    item: ce:customcrops:greenhouse_glass
+    price: 500.0

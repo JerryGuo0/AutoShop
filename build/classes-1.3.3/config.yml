@@ -1,0 +1,4 @@
+settings:
+  # 如果为 true，原版收购条目不会接受 CraftEngine/Slimefun 自定义物品，
+  # 防止玩家把自定义物品当作同材质的原版物品出售。
+  reject-custom-as-vanilla: true

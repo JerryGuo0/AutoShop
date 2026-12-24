@@ -1,0 +1,143 @@
+order: 1
+name: 金星作物
+items:
+  stardew_sweet_gem_berry_gold:
+    item: ce:customcrops:stardew_sweet_gem_berry_gold
+    price: 60.0
+    daily-limit: 0
+  stardew_starfruit_gold:
+    item: ce:customcrops:stardew_starfruit_gold
+    price: 18.0
+    daily-limit: 0
+  stardew_ancient_fruit_gold:
+    item: ce:customcrops:stardew_ancient_fruit_gold
+    price: 11.0
+    daily-limit: 0
+  stardew_pumpkin_gold:
+    item: ce:customcrops:stardew_pumpkin_gold
+    price: 7.68
+    daily-limit: 0
+  stardew_fairy_rose_gold:
+    item: ce:customcrops:stardew_fairy_rose_gold
+    price: 6.96
+    daily-limit: 0
+  stardew_melon_gold:
+    item: ce:customcrops:stardew_melon_gold
+    price: 6.0
+    daily-limit: 0
+  stardew_rhubarb_gold:
+    item: ce:customcrops:stardew_rhubarb_gold
+    price: 5.28
+    daily-limit: 0
+  stardew_cauliflower_gold:
+    item: ce:customcrops:stardew_cauliflower_gold
+    price: 4.2
+    daily-limit: 0
+  stardew_artichoke_gold:
+    item: ce:customcrops:stardew_artichoke_gold
+    price: 3.84
+    daily-limit: 0
+  stardew_yam_gold:
+    item: ce:customcrops:stardew_yam_gold
+    price: 3.84
+    daily-limit: 0
+  stardew_amaranth_gold:
+    item: ce:customcrops:stardew_amaranth_gold
+    price: 3.6
+    daily-limit: 0
+  stardew_poppy_gold:
+    item: ce:customcrops:stardew_poppy_gold
+    price: 3.36
+    daily-limit: 0
+  stardew_strawberry_gold:
+    item: ce:customcrops:stardew_strawberry_gold
+    price: 2.88
+    daily-limit: 0
+  stardew_beet_gold:
+    item: ce:customcrops:stardew_beet_gold
+    price: 2.4
+    daily-limit: 0
+  stardew_radish_gold:
+    item: ce:customcrops:stardew_radish_gold
+    price: 2.16
+    daily-limit: 0
+  stardew_summer_spangle_gold:
+    item: ce:customcrops:stardew_summer_spangle_gold
+    price: 2.16
+    daily-limit: 0
+  stardew_taro_root_gold:
+    item: ce:customcrops:stardew_taro_root_gold
+    price: 2.0
+    daily-limit: 0
+  stardew_potato_gold:
+    item: ce:customcrops:stardew_potato_gold
+    price: 1.92
+    daily-limit: 0
+  stardew_sunflower_gold:
+    item: ce:customcrops:stardew_sunflower_gold
+    price: 1.92
+    daily-limit: 0
+  stardew_cranberries_gold:
+    item: ce:customcrops:stardew_cranberries_gold
+    price: 1.8
+    daily-limit: 0
+  stardew_broccoli_gold:
+    item: ce:customcrops:stardew_broccoli_gold
+    price: 1.68
+    daily-limit: 0
+  stardew_cactus_fruit_gold:
+    item: ce:customcrops:stardew_cactus_fruit_gold
+    price: 1.5
+    daily-limit: 0
+  stardew_powdermelon_gold:
+    item: ce:customcrops:stardew_powdermelon_gold
+    price: 1.44
+    daily-limit: 0
+  stardew_blue_jazz_gold:
+    item: ce:customcrops:stardew_blue_jazz_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_blueberry_gold:
+    item: ce:customcrops:stardew_blueberry_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_carrot_gold:
+    item: ce:customcrops:stardew_carrot_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_coffee_bean_gold:
+    item: ce:customcrops:stardew_coffee_bean_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_fiber_gold:
+    item: ce:customcrops:stardew_fiber_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_green_bean_gold:
+    item: ce:customcrops:stardew_green_bean_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_parsnip_gold:
+    item: ce:customcrops:stardew_parsnip_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_summer_squash_gold:
+    item: ce:customcrops:stardew_summer_squash_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_tea_leaves_gold:
+    item: ce:customcrops:stardew_tea_leaves_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_tulip_gold:
+    item: ce:customcrops:stardew_tulip_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_unmilled_rice_gold:
+    item: ce:customcrops:stardew_unmilled_rice_gold
+    price: 1.2
+    daily-limit: 0
+  stardew_wheat_gold:
+    item: ce:customcrops:stardew_wheat_gold
+    price: 1.2
+    daily-limit: 0

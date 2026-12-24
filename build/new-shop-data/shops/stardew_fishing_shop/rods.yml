@@ -1,0 +1,24 @@
+order: 1
+name: 鱼竿
+items:
+  beginner_rod:
+    item: cf:beginner_rod
+    price: 200.0
+  silver_rod:
+    item: cf:silver_rod
+    price: 1800.0
+  golden_rod:
+    item: cf:golden_rod
+    price: 7500.0
+  star_rod:
+    item: cf:star_rod
+    price: 12000.0
+  bone_rod:
+    item: cf:bone_rod
+    price: 3500.0
+  magical_rod:
+    item: cf:magical_rod
+    price: 6000.0
+  master_rod:
+    item: cf:master_rod
+    price: 18000.0

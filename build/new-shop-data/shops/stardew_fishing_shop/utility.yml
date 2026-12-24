@@ -1,0 +1,9 @@
+order: 4
+name: 钓具工具
+items:
+  delicate_hook:
+    item: cf:delicate_hook
+    price: 500.0
+  fishfinder:
+    item: cf:fishfinder
+    price: 1500.0

@@ -1,0 +1,6 @@
+order: 4
+name: 沙子
+items:
+  sand:
+    item: minecraft:sand
+    price: 0.01

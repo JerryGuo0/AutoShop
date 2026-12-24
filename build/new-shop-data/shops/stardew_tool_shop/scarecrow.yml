@@ -1,0 +1,6 @@
+order: 6
+name: 稻草人
+items:
+  scarecrow:
+    item: ce:customcrops:scarecrow
+    price: 800.0

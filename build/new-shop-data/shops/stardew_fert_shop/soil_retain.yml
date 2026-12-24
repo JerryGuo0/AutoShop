@@ -1,0 +1,12 @@
+order: 4
+name: 保土肥料
+items:
+  soil_retain_1:
+    item: ce:customcrops:soil_retain_1
+    price: 250.0
+  soil_retain_2:
+    item: ce:customcrops:soil_retain_2
+    price: 750.0
+  soil_retain_3:
+    item: ce:customcrops:soil_retain_3
+    price: 2250.0

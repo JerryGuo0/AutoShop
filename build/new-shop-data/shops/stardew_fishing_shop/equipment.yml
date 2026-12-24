@@ -1,0 +1,15 @@
+order: 3
+name: 钓具装备
+items:
+  angler_helmet:
+    item: cf:angler_helmet
+    price: 800.0
+  deep_sea_chestplate:
+    item: cf:deep_sea_chestplate
+    price: 2000.0
+  swift_leggings:
+    item: cf:swift_leggings
+    price: 1200.0
+  sturdy_boots:
+    item: cf:sturdy_boots
+    price: 1000.0

@@ -1,0 +1,6 @@
+order: 1
+name: 红砖
+items:
+  bricks:
+    item: minecraft:bricks
+    price: 0.01

@@ -1,0 +1,51 @@
+order: 2
+name: 混凝土
+items:
+  white_concrete:
+    item: minecraft:white_concrete
+    price: 0.01
+  orange_concrete:
+    item: minecraft:orange_concrete
+    price: 0.01
+  magenta_concrete:
+    item: minecraft:magenta_concrete
+    price: 0.01
+  light_blue_concrete:
+    item: minecraft:light_blue_concrete
+    price: 0.01
+  yellow_concrete:
+    item: minecraft:yellow_concrete
+    price: 0.01
+  lime_concrete:
+    item: minecraft:lime_concrete
+    price: 0.01
+  pink_concrete:
+    item: minecraft:pink_concrete
+    price: 0.01
+  gray_concrete:
+    item: minecraft:gray_concrete
+    price: 0.01
+  light_gray_concrete:
+    item: minecraft:light_gray_concrete
+    price: 0.01
+  cyan_concrete:
+    item: minecraft:cyan_concrete
+    price: 0.01
+  purple_concrete:
+    item: minecraft:purple_concrete
+    price: 0.01
+  blue_concrete:
+    item: minecraft:blue_concrete
+    price: 0.01
+  brown_concrete:
+    item: minecraft:brown_concrete
+    price: 0.01
+  green_concrete:
+    item: minecraft:green_concrete
+    price: 0.01
+  red_concrete:
+    item: minecraft:red_concrete
+    price: 0.01
+  black_concrete:
+    item: minecraft:black_concrete
+    price: 0.01

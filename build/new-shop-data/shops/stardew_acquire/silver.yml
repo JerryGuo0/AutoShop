@@ -1,0 +1,143 @@
+order: 4
+name: 银星作物
+items:
+  stardew_sweet_gem_berry_silver:
+    item: ce:customcrops:stardew_sweet_gem_berry_silver
+    price: 45.0
+    daily-limit: 0
+  stardew_starfruit_silver:
+    item: ce:customcrops:stardew_starfruit_silver
+    price: 13.5
+    daily-limit: 0
+  stardew_ancient_fruit_silver:
+    item: ce:customcrops:stardew_ancient_fruit_silver
+    price: 8.25
+    daily-limit: 0
+  stardew_pumpkin_silver:
+    item: ce:customcrops:stardew_pumpkin_silver
+    price: 5.76
+    daily-limit: 0
+  stardew_fairy_rose_silver:
+    item: ce:customcrops:stardew_fairy_rose_silver
+    price: 5.22
+    daily-limit: 0
+  stardew_melon_silver:
+    item: ce:customcrops:stardew_melon_silver
+    price: 4.5
+    daily-limit: 0
+  stardew_rhubarb_silver:
+    item: ce:customcrops:stardew_rhubarb_silver
+    price: 3.96
+    daily-limit: 0
+  stardew_cauliflower_silver:
+    item: ce:customcrops:stardew_cauliflower_silver
+    price: 3.15
+    daily-limit: 0
+  stardew_artichoke_silver:
+    item: ce:customcrops:stardew_artichoke_silver
+    price: 2.88
+    daily-limit: 0
+  stardew_yam_silver:
+    item: ce:customcrops:stardew_yam_silver
+    price: 2.88
+    daily-limit: 0
+  stardew_amaranth_silver:
+    item: ce:customcrops:stardew_amaranth_silver
+    price: 2.7
+    daily-limit: 0
+  stardew_poppy_silver:
+    item: ce:customcrops:stardew_poppy_silver
+    price: 2.52
+    daily-limit: 0
+  stardew_strawberry_silver:
+    item: ce:customcrops:stardew_strawberry_silver
+    price: 2.16
+    daily-limit: 0
+  stardew_beet_silver:
+    item: ce:customcrops:stardew_beet_silver
+    price: 1.8
+    daily-limit: 0
+  stardew_radish_silver:
+    item: ce:customcrops:stardew_radish_silver
+    price: 1.62
+    daily-limit: 0
+  stardew_summer_spangle_silver:
+    item: ce:customcrops:stardew_summer_spangle_silver
+    price: 1.62
+    daily-limit: 0
+  stardew_taro_root_silver:
+    item: ce:customcrops:stardew_taro_root_silver
+    price: 1.5
+    daily-limit: 0
+  stardew_potato_silver:
+    item: ce:customcrops:stardew_potato_silver
+    price: 1.44
+    daily-limit: 0
+  stardew_sunflower_silver:
+    item: ce:customcrops:stardew_sunflower_silver
+    price: 1.44
+    daily-limit: 0
+  stardew_cranberries_silver:
+    item: ce:customcrops:stardew_cranberries_silver
+    price: 1.35
+    daily-limit: 0
+  stardew_broccoli_silver:
+    item: ce:customcrops:stardew_broccoli_silver
+    price: 1.26
+    daily-limit: 0
+  stardew_cactus_fruit_silver:
+    item: ce:customcrops:stardew_cactus_fruit_silver
+    price: 1.12
+    daily-limit: 0
+  stardew_powdermelon_silver:
+    item: ce:customcrops:stardew_powdermelon_silver
+    price: 1.08
+    daily-limit: 0
+  stardew_blue_jazz_silver:
+    item: ce:customcrops:stardew_blue_jazz_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_blueberry_silver:
+    item: ce:customcrops:stardew_blueberry_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_carrot_silver:
+    item: ce:customcrops:stardew_carrot_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_coffee_bean_silver:
+    item: ce:customcrops:stardew_coffee_bean_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_fiber_silver:
+    item: ce:customcrops:stardew_fiber_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_green_bean_silver:
+    item: ce:customcrops:stardew_green_bean_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_parsnip_silver:
+    item: ce:customcrops:stardew_parsnip_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_summer_squash_silver:
+    item: ce:customcrops:stardew_summer_squash_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_tea_leaves_silver:
+    item: ce:customcrops:stardew_tea_leaves_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_tulip_silver:
+    item: ce:customcrops:stardew_tulip_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_unmilled_rice_silver:
+    item: ce:customcrops:stardew_unmilled_rice_silver
+    price: 0.9
+    daily-limit: 0
+  stardew_wheat_silver:
+    item: ce:customcrops:stardew_wheat_silver
+    price: 0.9
+    daily-limit: 0

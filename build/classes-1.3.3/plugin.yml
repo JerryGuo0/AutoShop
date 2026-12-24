@@ -1,0 +1,24 @@
+name: AutoShop
+version: 1.3.3
+main: com.magicworkshop.autoshop.AutoShopPlugin
+api-version: '1.21'
+author: MagicWorkshop
+description: Configurable multi-shop acquisition and sale system with daily limits.
+depend:
+  - Vault
+softdepend:
+  - CraftEngine
+  - Slimefun
+commands:
+  autoshop:
+    description: Open the configured shop list.
+    usage: /autoshop [shopId|prices <shopId>|reload]
+    aliases:
+      - ashop
+permissions:
+  autoshop.use:
+    description: Allows opening shops.
+    default: true
+  autoshop.admin:
+    description: Allows reloading the shop configuration.
+    default: op

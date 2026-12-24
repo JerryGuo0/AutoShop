@@ -1,0 +1,12 @@
+order: 3
+name: 洒水器
+items:
+  sprinkler_1_item:
+    item: ce:customcrops:sprinkler_1_item
+    price: 1000.0
+  sprinkler_2_item:
+    item: ce:customcrops:sprinkler_2_item
+    price: 3000.0
+  sprinkler_3_item:
+    item: ce:customcrops:sprinkler_3_item
+    price: 8000.0
